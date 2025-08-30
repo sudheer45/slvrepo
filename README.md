@@ -1,1 +1,1 @@
-"# hi , i am sai sudheer , completed my masters at fau in computer science " 
+"# about me : i am sai sudheer nippuleti , completed my masters in computer science at fau." 
